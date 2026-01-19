@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AISH 중급과정 스페셜 교육 - Expert 훈련과정</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700;900&display=swap');
+        
+        body { 
+            font-family: 'Pretendard', sans-serif; 
+            overflow-x: hidden;
+        }
+
+        .gradient-bg { 
+            background: radial-gradient(circle at top right, #312e81, #1e1b4b);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation (Floating) -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-brain text-white text-sm"></i>
+                </div>
+                <span class="font-black text-xl tracking-tight text-indigo-900">AISH Expert</span>
+            </div>
+            <a href="#apply" class="bg-indigo-600 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-indigo-700 transition-colors">
+                신청하기
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white pt-40 pb-32 px-4 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute top-1/4 left-10 w-64 h-64 bg-blue-400 rounded-full blur-[100px]"></div>
+            <div class="absolute bottom-1/4 right-10 w-80 h-80 bg-indigo-500 rounded-full blur-[120px]"></div>
+        </div>
+        
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <div class="inline-block px-4 py-1.5 border border-indigo-400/30 rounded-full bg-indigo-500/10 mb-6 reveal">
+                <span class="text-indigo-300 font-bold text-sm tracking-widest uppercase">Expert Training Program</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black mb-8 leading-[1.15] reveal">
+                AISH 중급 회원을 위한<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-yellow-500">스페셜 전문가 과정</span>
+            </h1>
+            <p class="text-lg md:text-2xl font-light text-slate-300 mb-12 max-w-3xl mx-auto leading-relaxed reveal">
+                단순한 도구 활용법을 넘어 실무 비즈니스 결과물을 도출하는<br class="hidden md:block"> 
+                국내 최고 수준의 5주 집중 마스터 클래스입니다.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center reveal">
+                <a href="#curriculum" class="w-full sm:w-auto bg-white text-indigo-900 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-slate-100 transition-all">
+                    커리큘럼 보기
+                </a>
+                <a href="#apply" class="w-full sm:w-auto bg-indigo-500 text-white px-10 py-4 rounded-2xl font-bold text-lg hover:bg-indigo-400 transition-all border border-indigo-400/50 shadow-xl shadow-indigo-900/20">
+                    지금 바로 등록 <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quick Info Cards -->
+    <section class="max-w-6xl mx-auto px-4 -mt-16 relative z-20">
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100 reveal">
+                <div class="w-12 h-12 bg-indigo-100 rounded-2xl flex items-center justify-center mb-6">
+                    <i class="far fa-calendar-alt text-indigo-600 text-xl"></i>
+                </div>
+                <h4 class="text-slate-500 text-sm font-bold mb-1 uppercase tracking-wider">Education Schedule</h4>
+                <p class="text-xl font-bold text-slate-900">2026.2.11 ~ 3.18</p>
+                <p class="text-slate-500 mt-2 text-sm font-medium">매주 수요일 저녁 9시 (5주간)</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100 reveal" style="transition-delay: 100ms;">
+                <div class="w-12 h-12 bg-emerald-100 rounded-2xl flex items-center justify-center mb-6">
+                    <i class="fas fa-video text-emerald-600 text-xl"></i>
+                </div>
+                <h4 class="text-slate-500 text-sm font-bold mb-1 uppercase tracking-wider">Learning Method</h4>
+                <p class="text-xl font-bold text-slate-900">실시간 Zoom Live</p>
+                <p class="text-slate-500 mt-2 text-sm font-medium">다시보기 및 실습 자료 무제한 제공</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100 reveal" style="transition-delay: 200ms;">
+                <div class="w-12 h-12 bg-amber-100 rounded-2xl flex items-center justify-center mb-6">
+                    <i class="fas fa-award text-amber-600 text-xl"></i>
+                </div>
+                <h4 class="text-slate-500 text-sm font-bold mb-1 uppercase tracking-wider">Benefit</h4>
+                <p class="text-xl font-bold text-slate-900">전문가 수료증 발급</p>
+                <p class="text-slate-500 mt-2 text-sm font-medium">AISH 협회 공인 전문가 인증</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Section -->
+    <section class="max-w-7xl mx-auto py-32 px-6">
+        <div class="flex flex-col lg:flex-row gap-16 items-center">
+            <div class="flex-1 reveal">
+                <h3 class="text-indigo-600 font-black text-lg mb-4 tracking-tighter uppercase italic">Why Expert Course?</h3>
+                <h2 class="text-4xl md:text-5xl font-black text-slate-900 leading-tight mb-8">
+                    단순히 아는 것을 넘어<br>
+                    <span class="text-indigo-600 underline decoration-indigo-200 underline-offset-8">직접 만드는 전문가</span>가 됩니다.
+                </h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">1</div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">실무 밀착형 결과물</h4>
+                            <p class="text-slate-600">사업계획서부터 홈페이지까지, 5주 후 당신의 포트폴리오에 남을 실질적인 결과물을 함께 만듭니다.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">2</div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">최신 AI 에이전트 구축</h4>
+                            <p class="text-slate-600">단순 채팅을 넘어 특정 업무를 완수하는 전용 AI 에이전트를 설계하고 자동화 시스템을 완성합니다.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold">3</div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-2">개인 브랜딩 완성</h4>
+                            <p class="text-slate-600">교보문고 전자책 출간 과정을 통해 당신의 지식을 상품화하고 전문가로서의 시장 가치를 증명하세요.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-1 w-full reveal">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-indigo-200 rounded-full blur-[100px] opacity-30 -z-10"></div>
+                    <div class="bg-indigo-900 rounded-[3rem] p-10 text-white shadow-2xl relative">
+                        <div class="absolute -top-6 -right-6 w-24 h-24 bg-yellow-400 rounded-full flex items-center justify-center text-indigo-900 font-black text-center text-sm rotate-12 shadow-lg">
+                            선착순<br>마감임박
+                        </div>
+                        <h4 class="text-2xl font-bold mb-8">교육 참여 핵심 지표</h4>
+                        <div class="space-y-8">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-indigo-200 font-bold">실습 비중</span>
+                                    <span class="font-bold">90%</span>
+                                </div>
+                                <div class="w-full bg-indigo-800 rounded-full h-3">
+                                    <div class="bg-indigo-400 h-3 rounded-full transition-all duration-1000 ease-out" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-indigo-200 font-bold">수료생 만족도</span>
+                                    <span class="font-bold">98.5%</span>
+                                </div>
+                                <div class="w-full bg-indigo-800 rounded-full h-3">
+                                    <div class="bg-emerald-400 h-3 rounded-full transition-all duration-1000 ease-out" style="width: 98%;"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-indigo-200 font-bold">업무 효율 개선도</span>
+                                    <span class="font-bold">350%</span>
+                                </div>
+                                <div class="w-full bg-indigo-800 rounded-full h-3">
+                                    <div class="bg-amber-400 h-3 rounded-full transition-all duration-1000 ease-out" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-10 text-indigo-300 text-sm leading-relaxed italic">
+                            * AISH 중급 과정 수료 데이터 기반 예상 성과 지표입니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Grid -->
+    <section id="curriculum" class="bg-slate-900 py-32 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 reveal">
+                <h3 class="text-indigo-400 font-bold text-lg mb-4 uppercase tracking-[0.3em]">Master Curriculum</h3>
+                <h2 class="text-4xl md:text-5xl font-black text-white mb-6">전문화된 8대 핵심 커리큘럼</h2>
+                <p class="text-slate-400 text-lg max-w-2xl mx-auto">각 분야 최고의 팁을 압축한 고밀도 커리큘럼입니다.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+                <!-- Card 1 -->
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">01</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">정부과제 사업계획서</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">AI를 활용한 고도화된 사업계획서 자동 생성 및 피드백 시스템 구축</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">1주차 특강</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover" style="transition-delay: 50ms;">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">02</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">유튜브 CF 제작</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">브랜드 아이덴티티를 살린 감각적인 AI 홍보 동영상 마스터 클래스</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">실습 집중</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover" style="transition-delay: 100ms;">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">03</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">교보문고 전자책</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">기획부터 원고 작성, 디자인, 정식 유통까지의 전 과정 원스톱 가이드</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">출간 보장</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover" style="transition-delay: 150ms;">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">04</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">1시간 랜딩페이지</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">코딩 없이 AI로 기획부터 배포까지 완료하는 고효율 웹사이트 구축</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">실무 최적화</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+                <!-- Row 2 -->
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">05</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">업무 자동화 에이전트</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">워크플로우를 자동화하는 커스텀 AI 비서 및 에이전트 연동 기술</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">생산성 혁신</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">06</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">Notebook LM 활용</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">방대한 자료를 즉시 제안서와 강의자료로 변환하는 지식 관리 기법</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">구글 AI 스택</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">07</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">구글 제미나이 마스터</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">워크스페이스에 완벽히 통합된 제미나이를 통한 비즈니스 가속화</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">기업용 AI</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+                <div class="group bg-slate-800/50 p-8 rounded-3xl border border-slate-700 hover:border-indigo-500 hover:bg-slate-800 transition-all card-hover">
+                    <span class="text-3xl font-black text-indigo-500/30 group-hover:text-indigo-500 transition-colors">08</span>
+                    <h5 class="text-xl font-bold text-white mt-4 mb-3">미드저니/캔바 홍보</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed">최고의 생성 AI 이미지를 활용한 전문적인 홍보 마케팅 디자인</p>
+                    <div class="mt-6 pt-6 border-t border-slate-700/50 flex justify-between items-center">
+                        <span class="text-indigo-400 text-xs font-bold uppercase tracking-tighter">비주얼 전략</span>
+                        <i class="fas fa-plus text-slate-600 text-xs"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section id="apply" class="py-32 px-4 relative overflow-hidden">
+        <div class="absolute inset-0 bg-indigo-50 -z-10"></div>
+        <div class="max-w-4xl mx-auto reveal">
+            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden grid lg:grid-cols-5">
+                <div class="lg:col-span-2 bg-indigo-600 p-12 text-white flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-3xl font-black mb-6 leading-tight">Expert 과정<br>함께 시작하세요.</h3>
+                        <p class="text-indigo-100 mb-8 opacity-80 leading-relaxed">전문가의 길은 멀지 않습니다. 5주 뒤 완전히 달라진 업무 생산성을 직접 경험해 보세요.</p>
+                        <ul class="space-y-4 text-sm font-medium">
+                            <li class="flex items-center gap-3"><i class="fas fa-check-circle text-indigo-300"></i> 중급과정 회원 전용 특별가</li>
+                            <li class="flex items-center gap-3"><i class="fas fa-check-circle text-indigo-300"></i> 평생 소장 실습 가이드북</li>
+                            <li class="flex items-center gap-3"><i class="fas fa-check-circle text-indigo-300"></i> 전문가 커뮤니티 초대</li>
+                        </ul>
+                    </div>
+                    <div class="mt-12">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-indigo-500 flex items-center justify-center">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-indigo-200">문의전화</p>
+                                <p class="font-bold">02-123-4567</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-3 p-10 md:p-14">
+                    <form id="expertForm" class="space-y-5">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2 ml-1">성함</label>
+                                <input type="text" required placeholder="홍길동" class="w-full px-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-indigo-500 focus:bg-white outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2 ml-1">기수 (중급)</label>
+                                <input type="number" required placeholder="0기" class="w-full px-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-indigo-500 focus:bg-white outline-none transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2 ml-1">연락처</label>
+                            <input type="tel" required placeholder="010-0000-0000" class="w-full px-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-indigo-500 focus:bg-white outline-none transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2 ml-1">수강 유형</label>
+                            <select class="w-full px-4 py-4 bg-slate-50 border border-slate-200 rounded-2xl focus:ring-2 focus:ring-indigo-500 focus:bg-white outline-none transition-all appearance-none cursor-pointer">
+                                <option value="full">전체 패키지 마스터 과정 (추천)</option>
+                                <option value="partial">일부 과정 선택 수강 (상담 후 결정)</option>
+                            </select>
+                        </div>
+                        <div class="pt-6">
+                            <button type="submit" id="submitBtn" class="w-full bg-indigo-600 text-white font-black py-5 rounded-2xl text-xl shadow-xl shadow-indigo-100 hover:bg-indigo-700 transition-all flex items-center justify-center gap-2">
+                                <span>참가 신청 완료</span>
+                                <i class="fas fa-paper-plane text-sm"></i>
+                            </button>
+                        </div>
+                        <p class="text-center text-xs text-slate-400 font-medium">개인정보는 원활한 수강 안내 목적으로만 사용됩니다.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-20 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-indigo-600 rounded-xl flex items-center justify-center">
+                        <i class="fas fa-brain text-white"></i>
+                    </div>
+                    <span class="font-black text-2xl tracking-tight text-indigo-900">AISH Education</span>
+                </div>
+                <div class="flex gap-8 text-sm font-bold text-slate-500">
+                    <a href="#" class="hover:text-indigo-600 transition">협회소개</a>
+                    <a href="#" class="hover:text-indigo-600 transition">이용약관</a>
+                    <a href="#" class="hover:text-indigo-600 transition text-indigo-600">개인정보처리방침</a>
+                </div>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-indigo-100 hover:text-indigo-600 transition-all"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-indigo-100 hover:text-indigo-600 transition-all"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-indigo-100 hover:text-indigo-600 transition-all"><i class="fas fa-blog"></i></a>
+                </div>
+            </div>
+            <div class="text-center pt-8 border-t border-slate-50 text-slate-400 text-sm">
+                <p>© 2026 AISH 교육협회. AI 시대의 전문성을 함께 만들어갑니다.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Modal for Form Feedback -->
+    <div id="modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center px-4">
+        <div class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm"></div>
+        <div class="bg-white rounded-[2rem] p-10 max-w-sm w-full relative z-10 text-center shadow-2xl">
+            <div class="w-20 h-20 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6 text-3xl">
+                <i class="fas fa-check"></i>
+            </div>
+            <h4 class="text-2xl font-black text-slate-900 mb-2">신청 완료!</h4>
+            <p class="text-slate-500 mb-8 leading-relaxed">접수가 정상적으로 완료되었습니다. 곧 전문 상담원이 안내 연락을 드립니다.</p>
+            <button onclick="closeModal()" class="w-full bg-slate-900 text-white font-bold py-4 rounded-2xl hover:bg-slate-800 transition-all">
+                확인
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Scroll Reveal Effect
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Initial check on load
+        window.addEventListener("load", reveal);
+
+        // Form Submission Logic
+        const form = document.getElementById('expertForm');
+        const modal = document.getElementById('modal');
+        const submitBtn = document.getElementById('submitBtn');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 시각적 피드백: 로딩 상태
+            const originalContent = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<i class="fas fa-circle-notch animate-spin"></i> <span>처리 중...</span>`;
+            
+            // 가상의 딜레이 (서버 전송 흉내)
+            setTimeout(() => {
+                modal.classList.remove('hidden');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalContent;
+                form.reset();
+            }, 1500);
+        });
+
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+
+        // Smooth Scroll Logic for all browsers
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
